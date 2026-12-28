@@ -1,3 +1,6 @@
+## 1.14.0 In progress
+* Add DeployConfig.json (ADR-0013 Configuration Management) (MODPATBLK-234)
+
 ## 1.13.0 2026-04-15
 * Remove sensitive data from logs (MODPATBLK-192)
 * Add patron_block views for FQM (MODFQMMGR-770)
